@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Bonedi Heshel heritage kitchen emblem</title>
+  <circle cx="64" cy="64" r="61" fill="#873b2a"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#e2b64c" stroke-width="1.6"/>
+  <circle cx="64" cy="64" r="49" fill="none" stroke="#f8f0df" stroke-opacity=".62" stroke-width=".8"/>
+  <path d="M34 79V56a30 30 0 0 1 60 0v23" fill="none" stroke="#f8f0df" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M43 78V57a21 21 0 0 1 42 0v21" fill="#a84b35" stroke="#e2b64c" stroke-width="1.5"/>
+  <path d="M52 48c-5-7 5-9 0-16m12 16c-5-7 5-9 0-16m12 16c-5-7 5-9 0-16" fill="none" stroke="#f8f0df" stroke-width="2" stroke-linecap="round"/>
+  <path d="M43 74h42l-4 12H47z" fill="#f8f0df"/>
+  <path d="M39 87c4 10 14 15 25 15s21-5 25-15H39z" fill="#e2b64c"/>
+  <path d="M48 91c5 4 10 6 16 6s11-2 16-6" fill="none" stroke="#873b2a" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M26 64c5-2 8-6 9-12 4 5 4 10 0 14-3 3-6 2-9-2zm76 0c-5-2-8-6-9-12-4 5-4 10 0 14 3 3 6 2 9-2z" fill="#e2b64c"/>
+  <circle cx="64" cy="24" r="2" fill="#e2b64c"/>
+</svg>
